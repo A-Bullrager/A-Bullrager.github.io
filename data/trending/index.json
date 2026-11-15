@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-11-08",
+  "updated_at": "2026-11-15",
   "weeks": [
+    {
+      "date": "2026-11-15",
+      "captured_at": "2026-11-15",
+      "count": 11,
+      "top": "meta/astryx"
+    },
     {
       "date": "2026-11-08",
       "captured_at": "2026-11-08",
