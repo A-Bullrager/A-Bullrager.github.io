@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-11-15",
+  "updated_at": "2026-11-22",
   "weeks": [
+    {
+      "date": "2026-11-22",
+      "captured_at": "2026-11-22",
+      "count": 13,
+      "top": "backnotprop/plannotator"
+    },
     {
       "date": "2026-11-15",
       "captured_at": "2026-11-15",
