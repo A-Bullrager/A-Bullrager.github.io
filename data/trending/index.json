@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-01",
   "weeks": [
     {
       "date": "2026-11-29",
@@ -39,6 +39,12 @@
     }
   ],
   "months": [
+    {
+      "period": "2026-11",
+      "captured_at": "2026-12-01",
+      "count": 19,
+      "top": "Nutlope/hallmark"
+    },
     {
       "period": "2026-10",
       "captured_at": "2026-11-01",
