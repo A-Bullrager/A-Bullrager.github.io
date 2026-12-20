@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-20",
   "weeks": [
+    {
+      "date": "2026-12-20",
+      "captured_at": "2026-12-20",
+      "count": 15,
+      "top": "BitterSecurity/Decepticon"
+    },
     {
       "date": "2026-12-14",
       "captured_at": "2026-12-14",
