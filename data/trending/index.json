@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-27",
   "weeks": [
+    {
+      "date": "2026-12-27",
+      "captured_at": "2026-12-27",
+      "count": 15,
+      "top": "google/GNM"
+    },
     {
       "date": "2026-12-20",
       "captured_at": "2026-12-20",
