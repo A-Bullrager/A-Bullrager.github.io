@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2027-01-01",
   "weeks": [
     {
       "date": "2026-12-27",
@@ -63,6 +63,12 @@
     }
   ],
   "months": [
+    {
+      "period": "2026-12",
+      "captured_at": "2027-01-01",
+      "count": 24,
+      "top": "BitterSecurity/Decepticon"
+    },
     {
       "period": "2026-11",
       "captured_at": "2026-12-01",
